@@ -7,7 +7,7 @@
 <title>Сноубайк с инструктором в 40 минутах от МКАД — Эндуро Мир (концепт)</title>
 <meta name="description" content="Прокат сноубайков с инструктором в Домодедовском районе. Экипировка, обучение и маршрут в цене. От 4 000 ₽ за час, рейтинг 5,0 в Яндексе.">
 <meta name="theme-color" content="#F3F6F7">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath d='M15 2 27 8v12c0 4-5.4 7.3-12 8-6.6-.7-12-4-12-8V8z' fill='%230F1722'/%3E%3Cpath d='m7 19 4.5-7 3 4.3 2.5-3.3L23 19z' fill='%23C6F135'/%3E%3C/svg%3E">
+<link rel="icon" href="https://static.tildacdn.com/tild3339-3631-4666-b539-363935623934/favicon32.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geologica:wght,CRSV,SHRP@300..800,0,0..60&display=swap" rel="stylesheet">
 <script>
@@ -228,8 +228,10 @@ section{scroll-margin-top:80px}
 .deal .v{font-size:30px;font-weight:700;letter-spacing:-.02em;line-height:1.1}
 .deal h3{font-size:18px;line-height:1.25}
 .deal p{font-size:15px;color:#3A4652}
-.deal.wide{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
-.deal.wide .opt{border-top:1px solid var(--line);padding-top:12px}
+.deal.summer{grid-column:1/-1;background:var(--ice)}
+.deal.summer ul{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:10px 28px;font-size:15.5px;color:#3A4652}
+.deal.summer li{border-top:1px solid var(--line2);padding-top:10px}
+.deal.summer li b{color:var(--night);font-weight:600}
 
 /* отзывы */
 .trust{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:14px}
@@ -311,7 +313,7 @@ dialog[open]{animation:pop .35s var(--ease)}
   @supports (animation-timeline: view()){.steps:after{transform:scaleY(0);animation:growy linear both;animation-timeline:view();animation-range:entry 20% cover 60%}@keyframes growy{to{transform:scaleY(1)}}}
   .steps li{padding:0 0 0 64px;min-height:44px}
   .gift{grid-template-columns:1fr;padding:32px 22px;gap:28px}
-  .deals{grid-template-columns:1fr}.deal.wide{grid-column:auto;grid-template-columns:1fr}
+  .deals{grid-template-columns:1fr}
   .trust{grid-template-columns:1fr}.photos img{min-height:200px}
   .qa{grid-template-columns:1fr;gap:28px}
   .where{grid-template-columns:1fr}
@@ -344,10 +346,7 @@ dialog[open]{animation:pop .35s var(--ease)}
 <a class="sr" href="#book">Перейти к бронированию</a>
 <header class="top" id="top">
   <div class="wrap">
-    <a class="mark" href="#top" aria-label="ENDUROMIR — наверх">
-      <svg viewBox="0 0 30 30" aria-hidden="true"><path d="M15 2 27 8v12c0 4-5.4 7.3-12 8-6.6-.7-12-4-12-8V8z" fill="#0F1722"/><path d="m7 19 4.5-7 3 4.3 2.5-3.3L23 19z" fill="#C6F135"/></svg>
-      ENDUROMIR
-    </a>
+    <a class="mark" href="#top"><img src="img/logo-ink.svg" alt="ENDUROMIR — наверх" width="118" height="24"></a>
     <nav class="nav" aria-label="Разделы">
       <a href="#inside">Что входит</a><a href="#how">Как проходит</a><a href="#gift">Подарок</a><a href="#faq">Вопросы</a><a href="#where">Как добраться</a>
     </nav>
@@ -365,22 +364,22 @@ dialog[open]{animation:pop .35s var(--ease)}
     <div>
       <span class="note-ny"><b>Каникулы</b>31 декабря – 10 января: бронируйте заранее</span>
       <h1 id="h1">Сноубайк с&nbsp;инструктором в&nbsp;40&nbsp;минутах от&nbsp;МКАД</h1>
-      <p class="lead">Опыт и права не нужны. Подберём экипировку по росту, научим на поляне и проведём по лесному маршруту. Всё это уже в цене.</p>
+      <p class="lead">Опыт и права не нужны. Подберём экипировку и технику по росту и опыту, инструктор научит и проведёт по маршруту. Всё это уже в цене.</p>
       <ul class="facts">
         <li><a class="rate-link" href="https://yandex.ru/maps/org/80648340660/reviews/" target="_blank" rel="noopener" style="display:flex;gap:8px;align-items:center"><svg class="star" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.8l2.5 5.2 5.7.8-4.1 4 1 5.6L10 14.8l-5.1 2.6 1-5.6-4.1-4 5.7-.8z"/></svg><span><b>5,0</b> в Яндексе</span></a></li>
         <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 5.5V10l3 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>от 4 000 ₽ за час</li>
         <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5 16 5v5c0 3.6-2.6 6.4-6 7.5C6.6 16.4 4 13.6 4 10V5z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Экипировка в цене</li>
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="6" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4.5 17c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>С 8 лет</li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="6" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4.5 17c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Без прав и опыта</li>
       </ul>
     </div>
 
     <div class="stage" id="book">
-      <figure class="photo"><img src="img/rider-field.webp" alt="Райдер на сноубайке на заснеженном поле" width="800" height="1067" fetchpriority="high"><figcaption>Rockot R5, 250 см³</figcaption></figure>
+      <figure class="photo"><img src="img/rider-field.webp" alt="Райдер на сноубайке на заснеженном поле" width="800" height="1067" fetchpriority="high"></figure>
 
       <div class="pass-wrap" id="passWrap">
         <form class="pass" id="pass" aria-label="Бронирование катания" novalidate>
           <div class="pass-head">
-            <div class="t" id="passTitle"><b>Пропуск</b>на катание, сезон 2026/27</div>
+            <div class="t" id="passTitle"><b>Пропуск</b>на катание</div>
             <div class="mode" role="radiogroup" aria-label="Для кого">
               <label><input type="radio" name="mode" value="self" checked><span>Для себя</span></label>
               <label><input type="radio" name="mode" value="gift"><span>В подарок</span></label>
@@ -452,7 +451,7 @@ dialog[open]{animation:pop .35s var(--ease)}
       </article>
       <article class="tile t-forest">
         <img src="img/bike-forest.webp" alt="Сноубайк в еловом лесу" width="800" height="1067" loading="lazy">
-        <div class="cap"><h3>Лесной маршрут</h3><p>Прокладываем под ваш опыт, по глубокому снегу.</p></div>
+        <div class="cap"><h3>Маршрут специально для вас</h3><p>Проложим интересный маршрут, в том числе по глубокому снегу.</p></div>
       </article>
       <article class="tile t-care">
         <h3>После каждого заезда</h3>
@@ -472,8 +471,8 @@ dialog[open]{animation:pop .35s var(--ease)}
       <li><h3>Бронируете дату</h3><p>Предоплата — 500 ₽ с участника.</p></li>
       <li><h3>Приезжаете за 15–20 минут</h3><p>Чтобы спокойно переодеться и начать вовремя.</p></li>
       <li><h3>Подбираем технику и защиту</h3><p>По опыту, росту и весу — так безопаснее.</p></li>
-      <li><h3>Учитесь на поляне</h3><p>Газ, тормоз, повороты, работа весом.</p></li>
-      <li><h3>Едете по маршруту</h3><p>Инструктор впереди, вы — за ним по лесу.</p></li>
+      <li><h3>Учитесь с инструктором</h3><p>Расскажет тонкости вождения и научит на практике.</p></li>
+      <li><h3>Едете по маршруту</h3><p>Инструктор сопровождает вас весь заезд.</p></li>
     </ol>
   </div>
 </section>
@@ -483,17 +482,17 @@ dialog[open]{animation:pop .35s var(--ease)}
     <div class="gift">
       <div>
         <h2 id="h-gift">Подарите катание на&nbsp;сноубайке</h2>
-        <p>Сертификат оформим за пару сообщений. Нужны имя и контакты получателя.</p>
+        <p>Для оформления нужны имя и контакты получателя.</p>
         <ul class="need">
           <li>Если это сюрприз, подскажите рост, размер одежды и обуви — экипировку подберём заранее.</li>
-          <li>Скажите, есть ли у получателя опыт вождения: от этого зависит маршрут.</li>
+          <li>И есть ли у получателя опыт вождения: технику выдаём по опыту.</li>
         </ul>
         <div class="acts"><a class="btn lime" href="#book" data-gift="2">Оформить сертификат</a><a class="btn ghost" href="tel:+79035457718">Позвонить</a></div>
       </div>
       <div class="cards">
         <button class="gcard" type="button" data-gift="1"><b>Час на сноубайке</b><small>С инструктором, экипировкой и маршрутом</small><span class="p">4 000 ₽</span></button>
-        <button class="gcard" type="button" data-gift="2"><b>Два часа на сноубайке</b><small>Успеть освоиться и уйти на длинный маршрут</small><span class="p">7 000 ₽</span></button>
-        <button class="gcard" type="button" data-gift="5"><b>Абонемент: 5 занятий по 2 часа</b><small>Для тех, кто хочет научиться всерьёз</small><span class="p">20 000 ₽</span></button>
+        <button class="gcard" type="button" data-gift="2"><b>Два часа на сноубайке</b><small>С инструктором, экипировкой и маршрутом</small><span class="p">7 000 ₽</span></button>
+        <button class="gcard" type="button" data-gift="solo"><b>Индивидуальная тренировка</b><small>2 часа, один райдер и инструктор</small><span class="p">9 000 ₽</span></button>
       </div>
     </div>
   </div>
@@ -503,17 +502,22 @@ dialog[open]{animation:pop .35s var(--ease)}
   <div class="wrap">
     <div class="sec-h">
       <h2 id="h-deal">Когда выгоднее</h2>
-      <p>Для своих, для компаний и для тех, кто катается регулярно.</p>
+      <p>Скидки, праздники на базе и другая техника.</p>
     </div>
     <div class="deals">
       <article class="deal"><span class="v">−10%</span><h3>В день рождения</h3><p>Скидка действует за два дня до даты, в сам день и два дня после.</p></article>
       <article class="deal"><span class="v">10-й час</span><h3>бесплатно</h3><p>Копите моточасы: каждый десятый час аренды — в подарок.</p></article>
-      <article class="deal"><span class="v">1 500 ₽</span><h3>Камера GoPro на заезд</h3><p>Снимите свой маршрут. Можно заказать и профессионального фотографа.</p></article>
-      <article class="deal wide">
-        <div><span class="v">12 000 ₽</span><h3>Прохват на компанию</h3><p>До 6 человек, 4–6 часов, цена за участника. Для тех, у кого уже есть опыт.</p></div>
-        <div class="opt"><h3>Тур выходного дня</h3><p>Для групп до 5 человек привезём технику в согласованное место и проложим маршрут. На базе хватает места для праздника: шатёр, шашлыки.</p></div>
+      <article class="deal"><h3>Праздник на базе</h3><p>Места хватает, чтобы поставить шатёр и пожарить шашлыки. По запросу организуем профессионального фотографа.</p></article>
+      <article class="deal summer">
+        <h3>Ещё у нас: эндуро, питбайки и квадроциклы</h3>
+        <ul>
+          <li><b>4 000 ₽</b> за час, <b>6 000 ₽</b> за 2 часа, от двух человек</li>
+          <li><b>20 000 ₽</b> абонемент на 5 занятий по 2 часа, <b>40 000 ₽</b> на 10 занятий</li>
+          <li><b>12 000 ₽</b> с человека — прохват на компанию до 6 человек, 4–6 часов, для тех, у кого есть опыт</li>
+          <li><b>1 500 ₽</b> — камера GoPro на заезд</li>
+          <li>Тур выходного дня: для групп до 5 человек привезём мотоциклы в согласованное место</li>
+        </ul>
       </article>
-      <article class="deal"><span class="v">40 000 ₽</span><h3>Абонемент на 10 занятий</h3><p>По 2 часа. На 5 занятий — 20 000 ₽.</p></article>
     </div>
   </div>
 </section>
@@ -521,8 +525,8 @@ dialog[open]{animation:pop .35s var(--ease)}
 <section class="sec" aria-labelledby="h-trust">
   <div class="wrap">
     <div class="sec-h">
-      <h2 id="h-trust">Нам ставят пятёрки</h2>
-      <p>Рейтинг организации в Яндексе. Отзывы можно прочитать на картах.</p>
+      <h2 id="h-trust">Рейтинг 5,0 в Яндексе</h2>
+      <p>Отзывы гостей можно прочитать в Яндекс Картах.</p>
     </div>
     <div class="trust">
       <div class="score">
@@ -532,7 +536,7 @@ dialog[open]{animation:pop .35s var(--ease)}
       </div>
       <div class="photos">
         <img src="img/rider-seat.webp" alt="Райдер на сноубайке в лесу" width="800" height="1067" loading="lazy">
-        <img src="img/two-bikes.webp" alt="Сноубайк и питбайк на лесной поляне" width="800" height="1067" loading="lazy">
+        <img src="img/two-bikes.webp" alt="Сноубайк и мотоцикл на лесной поляне" width="800" height="1067" loading="lazy">
         <img src="img/track-close.webp" alt="Гусеница сноубайка крупным планом" width="800" height="1067" loading="lazy">
       </div>
     </div>
@@ -604,7 +608,7 @@ dialog[open]{animation:pop .35s var(--ease)}
   <div class="dlg">
     <button class="x" type="button" data-close aria-label="Закрыть">×</button>
     <h3 id="dlgH">Ваша заявка готова</h3>
-    <p class="sub">Отправьте её в Telegram или позвоните — подтвердим время и примем предоплату.</p>
+    <p class="sub">Отправьте её в Telegram или позвоните: подтвердим дату, время и предоплату.</p>
     <div class="msg" id="msg"></div>
     <div class="acts">
       <a class="btn lime" id="tgLink" href="#" target="_blank" rel="noopener">Отправить в Telegram</a>
@@ -620,8 +624,8 @@ dialog[open]{animation:pop .35s var(--ease)}
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
   const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const PRICE = { 1: 4000, 2: 7000 }, SOLO = 9000, PRE = 500;
-  const GIFT = { 1: ['Час на сноубайке', 4000], 2: ['Два часа на сноубайке', 7000], 5: ['Абонемент: 5 занятий по 2 часа', 20000] };
-  const st = { mode: 'self', date: null, ppl: 2, dur: 1, gift: 2 };
+  const GIFT = { '1': ['Час на сноубайке', 4000, '1 час'], '2': ['Два часа на сноубайке', 7000, '2 часа'], 'solo': ['Индивидуальная тренировка, 2 часа', 9000, 'Индивидуально'] };
+  const st = { mode: 'self', date: null, ppl: 2, dur: 1, gift: '2' };
   const fmt = n => n.toLocaleString('ru-RU').replace(/ /g, ' ');
   const plural = (n, a, b, c) => { const m10 = n % 10, m100 = n % 100; return m10 === 1 && m100 !== 11 ? a : (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14) ? b : c); };
   const people = n => `${n} ${plural(n, 'человек', 'человека', 'человек')}`;
@@ -670,16 +674,16 @@ dialog[open]{animation:pop .35s var(--ease)}
     $('#hint').classList.toggle('on', !gift && !!c.solo);
     const durWrap = $('#dur'), key = gift ? 'gift' : (c.solo ? 'solo' : 'self');
     if (durWrap.dataset.key === key) {
-      durWrap.querySelectorAll('input').forEach(i => { i.checked = gift ? +i.value === st.gift : +i.value === st.dur; });
+      durWrap.querySelectorAll('input').forEach(i => { i.checked = gift ? i.value === st.gift : +i.value === st.dur; });
     } else if (gift) {
       durWrap.className = 'seg three';
-      durWrap.innerHTML = Object.entries(GIFT).map(([k, [n, p]]) => `<label><input type="radio" name="g" value="${k}"${+k === st.gift ? ' checked' : ''}><span>${k === '5' ? 'Абонемент' : k === '1' ? '1 час' : '2 часа'}<small>${fmt(p)} ₽</small></span></label>`).join('');
+      durWrap.innerHTML = Object.entries(GIFT).map(([k, [n, p, short]]) => `<label><input type="radio" name="g" value="${k}"${k === st.gift ? ' checked' : ''}><span>${short}<small>${fmt(p)} ₽</small></span></label>`).join('');
     } else {
       durWrap.className = 'seg';
       durWrap.innerHTML = `<label><input type="radio" name="dur" value="1"${st.dur === 1 && !c.solo ? ' checked' : ''}${c.solo ? ' disabled' : ''}><span>1 час<small>4 000 ₽ с человека</small></span></label><label><input type="radio" name="dur" value="2"${st.dur === 2 || c.solo ? ' checked' : ''}><span>2 часа<small>${c.solo ? '9 000 ₽ индивидуально' : '7 000 ₽ с человека'}</small></span></label>`;
     }
     durWrap.dataset.key = key;
-    $('#passTitle').innerHTML = gift ? '<b>Сертификат</b>в подарок, сезон 2026/27' : '<b>Пропуск</b>на катание, сезон 2026/27';
+    $('#passTitle').innerHTML = gift ? '<b>Сертификат</b>в подарок' : '<b>Пропуск</b>на катание';
     $('#totalLabel').textContent = gift ? 'Номинал' : c.line;
     $('#pre').textContent = gift ? 'Оформим после пары сообщений в Telegram' : (st.ppl === 1 ? 'Предоплата при брони — 500 ₽' : `Предоплата ${fmt(PRE * st.ppl)} ₽: по 500 ₽ с участника`);
     $('#submit').textContent = gift ? 'Оформить сертификат' : 'Забронировать';
@@ -693,7 +697,7 @@ dialog[open]{animation:pop .35s var(--ease)}
     if (t.name === 'mode') { vt(() => { st.mode = t.value; if (st.mode === 'gift') st.ppl = 1; else st.ppl = Math.max(2, st.ppl); render(); }); return; }
     if (t.name === 'date') st.date = +t.value;
     if (t.name === 'dur') st.dur = +t.value;
-    if (t.name === 'g') st.gift = +t.value;
+    if (t.name === 'g') st.gift = t.value;
     render();
   });
   $('#minus').onclick = () => { st.ppl = Math.max(1, st.ppl - 1); render(); };
@@ -702,7 +706,7 @@ dialog[open]{animation:pop .35s var(--ease)}
   /* сертификаты из блока подарка */
   $$('[data-gift]').forEach(b => b.addEventListener('click', e => {
     e.preventDefault();
-    vt(() => { st.mode = 'gift'; st.gift = +b.dataset.gift; st.ppl = 1; $$('input[name=mode]').forEach(r => r.checked = r.value === 'gift'); render(); });
+    vt(() => { st.mode = 'gift'; st.gift = b.dataset.gift; st.ppl = 1; $$('input[name=mode]').forEach(r => r.checked = r.value === 'gift'); render(); });
     $('#book').scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'center' });
   }));
 
@@ -758,7 +762,7 @@ dialog[open]{animation:pop .35s var(--ease)}
   function size() {
     const r = cv.getBoundingClientRect(), dpr = Math.min(2, devicePixelRatio || 1);
     W = r.width; H = r.height; cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const n = Math.round(Math.min(130, Math.max(40, W * H / 9000)));
+    const n = Math.round(Math.min(220, Math.max(60, W * H / 5200)));
     while (flakes.length < n) flakes.push(make(false)); flakes.length = n;
   }
   function frame(t) {
