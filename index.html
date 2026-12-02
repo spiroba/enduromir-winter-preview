@@ -5,11 +5,37 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <title>Сноубайк с инструктором в 40 минутах от МКАД — Эндуро Мир (концепт)</title>
-<meta name="description" content="Прокат сноубайков с инструктором в Домодедовском районе. Экипировка, обучение и маршрут в цене. От 4 000 ₽ за час, рейтинг 5,0 в Яндексе.">
+<meta name="description" content="Прокат сноубайков с инструктором в Домодедовском районе. Можно без опыта и прав: экипировка, обучение и маршрут в цене. От 4 000 ₽ за час, рейтинг 5,0 в Яндексе.">
 <meta name="theme-color" content="#F3F6F7">
 <link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geologica:wght,CRSV,SHRP@300..800,0,0..60&display=swap" rel="stylesheet">
+<!-- превью ссылок в Telegram, VK и мессенджерах -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Эндуро Мир">
+<meta property="og:title" content="Сноубайк с инструктором в 40 минутах от МКАД">
+<meta property="og:description" content="Можно без опыта и прав. От 4 000 ₽ за час, экипировка и маршрут в цене. Рейтинг 5,0 в Яндексе.">
+<meta property="og:url" content="https://spiroba.github.io/enduromir-winter-preview/">
+<meta property="og:image" content="https://spiroba.github.io/enduromir-winter-preview/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- шрифт со своего хостинга: без запроса к Google Fonts, кириллица предзагружается -->
+<link rel="preload" href="fonts/geologica-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Geologica";font-style:normal;font-weight:300 800;font-display:swap;src:url(fonts/geologica-cyrillic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Geologica";font-style:normal;font-weight:300 800;font-display:swap;src:url(fonts/geologica-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SportsActivityLocation","name":"Эндуро Мир","url":"https://enduromir.ru/","telephone":"+7 903 545-77-18","email":"enduromir@mail.ru","image":"https://spiroba.github.io/enduromir-winter-preview/img/og.jpg","priceRange":"от 4 000 ₽","address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Московская область","addressLocality":"Домодедовский район","streetAddress":"территория рыболовного клуба «Русский осётр»"},"geo":{"@type":"GeoCoordinates","latitude":55.339562,"longitude":37.954}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Нужно ли водительское удостоверение?","acceptedAnswer":{"@type":"Answer","text":"Нет. Сноубайк — спортивный инвентарь, он не предназначен для дорог общего пользования, поэтому права не нужны."}},
+{"@type":"Question","name":"Я никогда не ездил на сноубайке. Получится?","acceptedAnswer":{"@type":"Answer","text":"Опыт приветствуется, но не обязателен: сноубайк подходит для любого уровня подготовки. Инструктор научит и будет рядом на маршруте."}},
+{"@type":"Question","name":"Как одеться?","acceptedAnswer":{"@type":"Answer","text":"Удобная одежда, которая не сковывает движения. Зимой — флисовая толстовка и термобельё. Защитную экипировку даём мы."}},
+{"@type":"Question","name":"Обучение оплачивается отдельно?","acceptedAnswer":{"@type":"Answer","text":"Нет, обучение входит в катание. Учимся на практике в процессе поездки."}},
+{"@type":"Question","name":"Можно приехать без записи?","acceptedAnswer":{"@type":"Answer","text":"Можно, но не советуем: скорее всего, вся техника будет занята. Лучше забронировать дату."}},
+{"@type":"Question","name":"Как оформить подарочный сертификат?","acceptedAnswer":{"@type":"Answer","text":"Нужны имя и контакты получателя. Если это сюрприз, сообщите рост, размер обуви и одежды и есть ли опыт вождения."}}]}
+</script>
 <script>
   /* сезон: новогодний слой до 14 января (по Москве); ?season=off|winter для проверки */
   (function () {
@@ -35,70 +61,82 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html.lock{overflow:hidden}
 body{margin:0;background:var(--snow);color:var(--night);font:400 17px/1.55 var(--f);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 img{display:block;max-width:100%}
 figure{margin:0}
 a{color:inherit}
-button{font:inherit;color:inherit}
+button,input{font:inherit;color:inherit}
 h1,h2,h3{font-weight:700;letter-spacing:-.022em;font-variation-settings:"SHRP" 40;margin:0;text-wrap:balance}
 p{margin:0;text-wrap:pretty}
 .wrap{max-width:1240px;margin:0 auto;padding:0 28px}
 :focus-visible{outline:3px solid var(--night);outline-offset:3px;border-radius:6px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.nw{white-space:nowrap}
 
-/* ---------- header ---------- */
-.top{position:sticky;top:0;z-index:40;background:rgba(243,246,247,.78);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+/* ---------- шапка ---------- */
+.top{position:sticky;top:0;z-index:40;background:rgba(243,246,247,.82);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
 .top.scrolled{border-bottom-color:var(--line)}
 .top .wrap{display:flex;align-items:center;gap:24px;height:68px}
-@media (max-width:1240px){.nav{gap:18px;font-size:15px}}
 /* фирменный шеврон «свисает» из шапки и уменьшается при прокрутке */
 .mark{position:relative;flex:none;align-self:stretch;width:70px}
 .mark .badge{position:absolute;left:0;top:8px;width:70px;height:auto;filter:drop-shadow(0 12px 18px rgba(15,23,34,.28));transition:width .35s var(--ease),top .35s var(--ease)}
-.top.scrolled .mark .badge{width:38px;top:5px}
+.top.scrolled .mark .badge,.top.menu-open .mark .badge{width:38px;top:5px}
+.concept-bar{background:var(--night);color:#B9C4CF;font-size:12.5px;text-align:center;padding:6px 18px}
 .nav{display:flex;gap:22px;font-size:15.5px}
-.nav a{text-decoration:none;color:var(--steel);white-space:nowrap}.nav a:hover{color:var(--night)}
-.top .tel,.top .btn{white-space:nowrap}
+.nav a{text-decoration:none;color:var(--steel);white-space:nowrap;padding:6px 0}.nav a:hover{color:var(--night)}
 .top .sp{flex:1}
-.tel{text-decoration:none;font-weight:600;font-size:15.5px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;font-weight:600;font-size:16px;transition:transform .2s var(--ease),background .2s,box-shadow .2s}
+.tel{text-decoration:none;font-weight:600;font-size:15.5px;white-space:nowrap}
+.menu-btn{display:none;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line2);background:var(--white);cursor:pointer;place-items:center}
+.menu-btn svg{width:20px;height:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;font-weight:600;font-size:16px;white-space:nowrap;transition:transform .2s var(--ease),background .2s,box-shadow .2s}
 .btn.gold{background:var(--gold);color:var(--night)}
 .btn.gold:hover{background:var(--gold2)}
 .btn.gold:active{transform:scale(.98)}
 .btn.dark{background:var(--night);color:#fff}.btn.dark:hover{background:var(--night2)}
 .btn.ghost{background:transparent;box-shadow:inset 0 0 0 1.5px var(--line2)}.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--night)}
 
-/* ---------- hero ---------- */
+/* меню на телефоне и планшете */
+.mnav{position:fixed;left:0;right:0;top:68px;z-index:39;background:var(--snow);border-bottom:1px solid var(--line);box-shadow:0 24px 40px -24px rgba(15,23,34,.35);padding:8px 18px 22px;transform:translateY(-8px);opacity:0;transition:transform .25s var(--ease),opacity .25s}
+.mnav.on{transform:none;opacity:1}
+.mnav[hidden]{display:none}
+.mnav a{display:flex;align-items:center;min-height:52px;border-bottom:1px solid var(--line);text-decoration:none;font-size:18px;font-weight:600}
+.mnav .mn-contacts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.mnav .mn-contacts a{border:0;min-height:44px;font-size:16px}
+.mnav .mn-contacts .btn{flex:1}
+
+/* ---------- первый экран ---------- */
 .hero{position:relative;isolation:isolate;padding:56px 0 36px}
 .hero>.wrap>div:first-child{position:relative;z-index:2}
 .snow{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;opacity:0;transition:opacity 1.2s}
 .snow.on{opacity:1}
 [data-snow="off"] .snow{display:none}
-.snow-btn{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--line2);background:transparent;cursor:pointer;display:grid;place-items:center;color:var(--steel);transition:background .2s,color .2s,border-color .2s}
-.snow-btn svg{width:20px;height:20px}
-.snow-btn[aria-pressed="true"]{background:var(--night);border-color:var(--night);color:#fff}
-.snow-btn:hover{border-color:var(--night);color:var(--night)}
-.snow-btn[aria-pressed="true"]:hover{color:var(--gold)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center}
 .note-ny{display:none;align-items:center;gap:10px;font-size:14.5px;color:var(--night);background:var(--white);border:1px solid var(--line);border-radius:999px;padding:7px 14px 7px 8px;margin-bottom:26px}
 .note-ny b{background:var(--night);color:var(--gold);font-weight:600;font-size:12.5px;border-radius:999px;padding:4px 10px}
 [data-season="ny"] .note-ny{display:inline-flex}
 .hero h1{font-size:clamp(40px,4.5vw,62px);line-height:1.03}
-.hero .lead{font-size:clamp(17px,1.4vw,19.5px);color:#3A4652;max-width:30em;margin:22px 0 30px}
-.facts{display:flex;flex-wrap:wrap;gap:10px 10px;margin:0;padding:0;list-style:none}
-.facts li{display:flex;align-items:center;gap:8px;font-size:15px;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:9px 13px}
+.hero .lead{font-size:clamp(17px,1.4vw,19.5px);color:#3A4652;max-width:30em;margin:22px 0 28px}
+.hero .lead b{color:var(--night);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.facts li{display:flex;align-items:center;gap:8px;font-size:15px;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:9px 13px;white-space:nowrap}
+.facts li.link{padding:0}
+.facts .rate-link{display:flex;align-items:center;gap:8px;padding:9px 13px;min-height:44px;text-decoration:none;border-radius:12px}
+.facts .rate-link:hover{box-shadow:inset 0 0 0 1.5px var(--night)}
 .facts svg{width:18px;height:18px;flex:none}
 .facts .star{color:#E8A300}
-.rate-link{text-decoration:none}.rate-link:hover{border-color:var(--night)}
+.snow-toggle{display:inline-flex;align-items:center;gap:8px;margin-top:18px;min-height:36px;padding:0 12px 0 8px;border:0;border-radius:999px;background:transparent;color:var(--steel);font-size:14px;cursor:pointer}
+.snow-toggle svg{width:18px;height:18px}
+.snow-toggle:hover{color:var(--night);background:rgba(15,23,34,.05)}
 
 /* сцена: фото + пропуск */
 .stage{position:relative;z-index:2;min-height:660px;perspective:1400px}
 .stage .photo{position:absolute;z-index:0;right:0;top:48px;width:60%;height:560px;border-radius:var(--r-xl);overflow:hidden;background:#cdd9df;clip-path:inset(0 0 0 100% round var(--r-xl));animation:wipe 1.1s var(--ease) .15s forwards}
 .stage .photo img{width:100%;height:100%;object-fit:cover;object-position:52% 60%;transform:scale(1.08);animation:settle 1.6s var(--ease) .15s forwards}
-.stage .photo figcaption{position:absolute;left:14px;bottom:14px;font-size:13px;color:var(--night);background:rgba(255,255,255,.86);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:7px 11px;border-radius:10px}
 @keyframes wipe{to{clip-path:inset(0 0 0 0 round var(--r-xl))}}
 @keyframes settle{to{transform:none}}
 
-/* ---------- PASS ---------- */
+/* ---------- ПРОПУСК ---------- */
 .pass-wrap{position:relative;z-index:3;width:min(390px,62%);transform-style:preserve-3d;animation:drop 1s var(--ease) .55s both}
 @keyframes drop{from{opacity:0;transform:translateY(40px) rotate(-6deg)}to{opacity:1;transform:none}}
 .pass{position:relative;view-transition-name:pass;background:var(--white);border-radius:var(--r-l);box-shadow:0 1px 0 rgba(15,23,34,.06),0 30px 60px -24px rgba(15,23,34,.45),0 12px 24px -16px rgba(15,23,34,.25);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) rotate(-.8deg);transition:transform .5s var(--ease);overflow:hidden;
@@ -118,19 +156,36 @@ p{margin:0;text-wrap:pretty}
 .row:last-child{border-bottom:0}
 .row-h{display:flex;justify-content:space-between;align-items:baseline;font-size:13.5px;color:var(--steel);margin-bottom:10px}
 .row-h b{color:var(--night);font-weight:600;font-size:14.5px}
-.dates{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px;margin:0 -2px;scrollbar-width:none}
+/* лента дат: 60 дней, месяцы, каникулы, стрелки на компьютере */
+.dates-wrap{position:relative}
+.dates{display:flex;align-items:stretch;gap:6px;overflow-x:auto;scroll-snap-type:x proximity;scroll-behavior:smooth;padding:2px 2px 6px;margin:0 -2px;scrollbar-width:none}
 .dates::-webkit-scrollbar{display:none}
+.mon{flex:none;scroll-snap-align:start;writing-mode:vertical-rl;transform:rotate(180deg);font-size:12px;font-weight:600;color:var(--steel);letter-spacing:.02em;text-align:center;padding:0 1px}
 .chip{position:relative;flex:none;scroll-snap-align:start}
 .chip input{position:absolute;opacity:0;inset:0;cursor:pointer}
-.chip span{display:flex;flex-direction:column;align-items:center;justify-content:center;width:50px;height:58px;border-radius:12px;border:1.5px solid var(--line2);font-size:12px;color:var(--steel);line-height:1.15;transition:border-color .2s,background .2s,color .2s}
+.chip span{display:flex;flex-direction:column;align-items:center;justify-content:center;width:50px;height:58px;border-radius:12px;border:1.5px solid var(--line2);font-size:13px;color:var(--steel);line-height:1.15;transition:border-color .2s,background .2s,color .2s}
 .chip span b{font-size:18px;color:var(--night);font-weight:600}
 .chip.we span{background:var(--ice2)}
-.chip.hol span:after{content:"";position:absolute;top:7px;right:7px;width:6px;height:6px;border-radius:50%;background:#E8A300}
-.chip input:checked+span{background:var(--night);border-color:var(--night);color:#C8D2DC}
-.chip input:checked+span b{color:#fff}
+.chip.hol span{box-shadow:inset 0 -4px 0 var(--gold)}
+.chip input:checked+span,.chip.other.on span{background:var(--night);border-color:var(--night);color:#C8D2DC}
+.chip input:checked+span b,.chip.other.on span b{color:#fff}
 .chip input:focus-visible+span{outline:2px solid var(--night);outline-offset:2px}
+.chip.other span{width:78px;font-size:13px;text-align:center;padding:0 6px}
+.chip.other span b{font-size:14px;line-height:1.2}
+.chip.other input[type=date]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.dnav{display:none;position:absolute;top:calc(50% - 18px);width:32px;height:32px;border:0;border-radius:50%;cursor:pointer;z-index:2;align-items:center;justify-content:center;font-size:19px;line-height:1;color:var(--night);background:var(--white);box-shadow:0 0 0 1.5px var(--line2),0 4px 10px -4px rgba(15,23,34,.3)}
+.dnav:hover{box-shadow:0 0 0 1.5px var(--night)}
+.dnav.prev{left:0}.dnav.next{right:0}
+.dnav[disabled]{opacity:0;pointer-events:none}
+@media (hover:hover){
+  .dnav{display:flex}
+  .dates{padding-left:38px;padding-right:38px;scroll-padding-inline:38px;-webkit-mask:linear-gradient(90deg,transparent 0,#000 30px,#000 calc(100% - 30px),transparent 100%);mask:linear-gradient(90deg,transparent 0,#000 30px,#000 calc(100% - 30px),transparent 100%)}
+}
+.legend{display:none;align-items:center;gap:8px;font-size:13px;color:var(--steel);margin-top:6px}
+.legend i{width:16px;height:4px;border-radius:2px;background:var(--gold)}
+.legend.on{display:flex}
 .stepper{display:flex;align-items:center;gap:14px}
-.stepper button{width:40px;height:40px;border-radius:12px;border:1.5px solid var(--line2);background:var(--white);font-size:20px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.stepper button{width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line2);background:var(--white);font-size:20px;line-height:1;cursor:pointer;display:grid;place-items:center}
 .stepper button:hover{border-color:var(--night)}
 .stepper button:disabled{opacity:.35;cursor:default}
 .stepper output{min-width:110px;font-size:16px;font-weight:600}
@@ -139,16 +194,17 @@ p{margin:0;text-wrap:pretty}
 .seg label{position:relative}
 .seg input{position:absolute;opacity:0;inset:0;cursor:pointer}
 .seg span{display:flex;flex-direction:column;justify-content:center;min-height:52px;padding:6px 12px;border-radius:12px;border:1.5px solid var(--line2);font-size:15px;font-weight:600;line-height:1.2;transition:background .2s,border-color .2s}
-.seg span small{font-weight:400;font-size:12.5px;color:var(--steel)}
+.seg span small{font-weight:400;font-size:12.5px;color:var(--steel);white-space:nowrap}
 .seg input:checked+span{border-color:var(--night);box-shadow:inset 0 0 0 1px var(--night);background:var(--ice2)}
 .seg input:disabled+span{opacity:.4}
 .seg input:focus-visible+span{outline:2px solid var(--night);outline-offset:2px}
 .hint{font-size:13.5px;color:#7A5600;background:#FFF5D6;border-radius:10px;padding:8px 11px;margin-top:10px;display:none}
+.hint a{color:inherit;font-weight:600}
 .hint.on{display:block}
 .pass-foot{display:grid;grid-template-columns:1fr auto;gap:4px 14px;align-items:end;margin-top:6px;padding:18px 22px 16px;background:var(--night);color:#fff;position:relative}
 .pass-foot:before{content:"";position:absolute;left:0;right:0;top:-1px;height:10px;background:radial-gradient(circle at 5px -1px,var(--white) 4.5px,transparent 5px) 0 0/14px 10px repeat-x}
 .total-l{font-size:13px;color:#B9C4CF}
-.total{font-size:40px;font-weight:700;letter-spacing:-.03em;line-height:1;display:flex;align-items:baseline;color:var(--gold)}
+.total{font-size:40px;font-weight:700;letter-spacing:-.03em;line-height:1;display:flex;align-items:baseline;color:var(--gold);white-space:nowrap}
 .total .cur{font-size:28px;margin-left:6px}
 .digits{display:inline-flex;overflow:hidden;height:1em;line-height:1}
 .dg{display:inline-block;height:1em;overflow:hidden;position:relative}
@@ -160,41 +216,43 @@ p{margin:0;text-wrap:pretty}
 .pass-cta{padding:4px 22px 22px;margin-top:-1px;background:var(--night);display:grid;gap:8px}
 .pass-cta .btn{width:100%;min-height:54px;font-size:16.5px}
 
-/* ---------- sections ---------- */
+/* ---------- секции ---------- */
 section{scroll-margin-top:80px}
 .sec{padding:104px 0 0}
 .sec-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:40px}
-.sec-h h2{font-size:clamp(30px,3.2vw,44px);line-height:1.08}
+.sec-h h2,.qa-h{font-size:clamp(30px,3.2vw,44px);line-height:1.08}
 .sec-h p{color:#3A4652;max-width:34em}
+.swipe{display:none;font-size:13.5px;color:var(--steel);margin:-28px 0 14px}
 
-/* bento: что входит */
-.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:minmax(150px,auto);gap:14px}
+/* что входит: две фотоплитки рядом, справа характеристики и инструктор, снизу чек-лист */
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}
 .tile{position:relative;background:var(--white);border-radius:var(--r-l);padding:24px;overflow:hidden}
 .tile h3{font-size:21px;line-height:1.2;margin-bottom:8px}
 .tile p{color:#3A4652;font-size:15.5px}
-.t-gear{grid-column:span 5;grid-row:span 3;padding:0;display:flex;flex-direction:column;background:var(--ice)}
-.t-gear img{flex:1;min-height:0;width:100%;object-fit:cover;object-position:50% 30%}
+.t-gear{grid-column:1/5;grid-row:1/3;padding:0;display:flex;flex-direction:column;background:var(--ice)}
+.t-gear img{flex:1;min-height:300px;width:100%;object-fit:cover;object-position:50% 30%}
 .t-gear .cap{padding:20px 24px 24px}
-.t-spec{grid-column:span 4;grid-row:span 2;background:var(--night);color:#fff}
-.t-spec h3{color:#fff}
-.t-spec p{color:#A9B5C1}
-.spec{display:grid;grid-template-columns:1fr 1fr;gap:18px 14px;margin-top:22px}
-.spec div{border-top:1px solid #2C3846;padding-top:10px}
-.spec b{display:block;font-size:30px;font-weight:600;letter-spacing:-.02em;line-height:1.1;color:var(--gold)}
-.spec span{font-size:13.5px;color:#A9B5C1}
-.t-coach{grid-column:span 3;grid-row:span 2;background:var(--gold)}
-.t-coach p{color:var(--gold-ink)}
-.t-forest{grid-column:span 4;grid-row:span 2;padding:0}
+.t-forest{grid-column:5/9;grid-row:1/3;padding:0;min-height:520px}
 .t-forest img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 72%}
-.t-forest .cap{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:var(--r-m);padding:14px 16px}
+.t-forest .cap{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:var(--r-m);padding:14px 16px}
 .t-forest .cap h3{font-size:18px;margin-bottom:2px}
 .t-forest .cap p{font-size:14.5px}
-.t-care{grid-column:span 3;grid-row:span 2}
-.t-care ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px;font-size:15px}
-.t-care li{display:flex;gap:10px;align-items:flex-start}
-.t-care li:before{content:"";flex:none;width:18px;height:18px;margin-top:2px;border-radius:6px;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.6 2.5L13 6.5' fill='none' stroke='%230F1722' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
+.t-spec{grid-column:9/13;grid-row:1;background:var(--night);color:#fff}
+.t-spec h3{color:#fff}
+.t-spec p{color:#A9B5C1}
+.spec{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.spec div{border-top:1px solid #2C3846;padding-top:10px}
+.spec b{display:block;font-size:28px;font-weight:600;letter-spacing:-.02em;line-height:1.1;color:var(--gold);white-space:nowrap}
+.spec span{font-size:13.5px;color:#A9B5C1}
+.t-coach{grid-column:9/13;grid-row:2;background:var(--gold)}
+.t-coach p{color:var(--gold-ink)}
+.t-care{grid-column:1/13;grid-row:3;display:flex;align-items:center;gap:32px;flex-wrap:wrap;padding:22px 28px}
+.t-care h3{margin:0;font-size:19px}
+.t-care ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 28px;font-size:15.5px}
+.t-care li{display:flex;gap:10px;align-items:center}
+.t-care li:before{content:"";flex:none;width:18px;height:18px;border-radius:6px;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.6 2.5L13 6.5' fill='none' stroke='%230F1722' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
 
-/* шаги: как проходит */
+/* шаги */
 .steps{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;list-style:none;padding:0;margin:0;counter-reset:s}
 .steps:before{content:"";position:absolute;left:0;right:0;top:21px;height:2px;background:var(--line2)}
 .steps:after{content:"";position:absolute;left:0;right:0;top:21px;height:2px;background:var(--night);transform-origin:0 50%;transform:scaleX(1)}
@@ -222,20 +280,22 @@ section{scroll-margin-top:80px}
 .gcard:hover{border-color:var(--gold);transform:translateX(4px)}
 .gcard b{font-size:18px;font-weight:600}
 .gcard small{grid-column:1;color:#9AA7B4;font-size:14px}
-.gcard .p{grid-row:1/3;grid-column:2;font-size:26px;font-weight:700;letter-spacing:-.02em;color:var(--gold)}
+.gcard .p{grid-row:1/3;grid-column:2;font-size:26px;font-weight:700;letter-spacing:-.02em;color:var(--gold);white-space:nowrap}
 
 /* выгоднее */
-.deals{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.deals{display:grid;gap:14px}
+.deals-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .deal{background:var(--white);border-radius:var(--r-l);padding:24px;display:flex;flex-direction:column;gap:8px}
-.deal .v{font-size:30px;font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.deal .v{font-size:30px;font-weight:700;letter-spacing:-.02em;line-height:1.1;white-space:nowrap}
 .deal h3{font-size:18px;line-height:1.25}
 .deal p{font-size:15px;color:#3A4652}
-.deal.summer{grid-column:1/-1;background:var(--ice)}
-.deal.summer ul{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:10px 28px;font-size:15.5px;color:#3A4652}
-.deal.summer li{border-top:1px solid var(--line2);padding-top:10px}
-.deal.summer li b{color:var(--night);font-weight:600}
+details.summer{background:var(--ice);border-radius:var(--r-l);padding:4px 24px 8px;border:0}
+details.summer summary{font-size:18px;padding:18px 0}
+details.summer ul{list-style:none;margin:0;padding:0 0 16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:10px 28px;font-size:15.5px;color:#3A4652}
+details.summer li{border-top:1px solid var(--line2);padding-top:10px}
+details.summer li b{color:var(--night);font-weight:600;white-space:nowrap}
 
-/* отзывы */
+/* отзывы: на странице выводятся только отзывы с оценкой 5 */
 .trust{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:14px}
 .score{background:var(--ice);border-radius:var(--r-l);padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;min-height:280px}
 .score .n{font-size:96px;font-weight:700;letter-spacing:-.04em;line-height:.9}
@@ -243,10 +303,18 @@ section{scroll-margin-top:80px}
 .score p{color:#3A4652}
 .photos{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
 .photos img{width:100%;height:100%;min-height:280px;object-fit:cover;border-radius:var(--r-l)}
+.reviews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px;padding:0;list-style:none}
+.reviews[hidden]{display:none}
+.review{background:var(--white);border-radius:var(--r-l);padding:22px;display:flex;flex-direction:column;gap:10px}
+.review .stars{color:#E8A300;letter-spacing:2px}
+.review p{color:#3A4652;font-size:15.5px}
+.review footer{font-size:14px;color:var(--steel);padding:0;margin-top:auto}
 
-/* правила + вопросы */
-.qa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:56px;align-items:start}
-.rules{background:var(--white);border-radius:var(--r-l);padding:26px}
+/* вопросы: на компьютере вопросы справа, правила слева; на телефоне вопросы перед правилами */
+.qa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);grid-template-areas:"h list" "rules list";gap:24px 56px;align-items:start}
+.qa-h{grid-area:h}
+.qa-list{grid-area:list}
+.rules{grid-area:rules;background:var(--white);border-radius:var(--r-l);padding:26px}
 .rules h3{font-size:19px;margin-bottom:14px}
 .rules ul{margin:0;padding:0;list-style:none;display:grid;gap:12px;font-size:15px;color:#3A4652}
 .rules li b{color:var(--night);font-weight:600}
@@ -260,35 +328,68 @@ details[open] summary i{background:var(--gold)}
 details[open] summary i:after{transform:translate(-50%,-50%) rotate(0)}
 details::details-content{block-size:0;overflow:hidden;transition:block-size .35s var(--ease),content-visibility .35s allow-discrete}
 details[open]::details-content{block-size:auto}
-details p{padding:0 50px 22px 0;color:#3A4652;font-size:16px}
+.qa-list details p{padding:0 50px 22px 0;color:#3A4652;font-size:16px}
 
-/* как добраться */
+/* как добраться: статичная карта всегда видна, интерактивная — по кнопке */
 .where{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:14px}
-.map{position:relative;border-radius:var(--r-l);overflow:hidden;background:var(--ice);min-height:360px}
-.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map{position:relative;border-radius:var(--r-l);overflow:hidden;background:var(--ice);min-height:380px}
+.map img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:var(--ice)}
+.map .map-btn{position:absolute;left:16px;bottom:16px;z-index:2;box-shadow:0 10px 24px -12px rgba(15,23,34,.5)}
+.map .attr{position:absolute;right:8px;bottom:8px;z-index:2;display:inline-flex;align-items:center;min-height:28px;font-size:12px;color:var(--steel);background:rgba(255,255,255,.9);padding:0 10px;border-radius:8px;text-decoration:none}
 .addr{background:var(--white);border-radius:var(--r-l);padding:30px;display:flex;flex-direction:column;gap:18px}
 .addr h3{font-size:22px;line-height:1.2}
 .addr p{color:#3A4652}
 .addr .acts{display:flex;flex-wrap:wrap;gap:10px}
-.contacts{display:grid;gap:6px;font-size:16px}
-.contacts a{text-decoration:none;font-weight:600}.contacts a:hover{text-decoration:underline}
+.contacts{display:grid;gap:2px;font-size:16px}
+.contacts a{text-decoration:none;font-weight:600;padding:4px 0}.contacts a:hover{text-decoration:underline}
 
-footer{padding:72px 0 120px;color:var(--steel);font-size:14.5px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;border-top:1px solid var(--line);padding-top:28px}
+/* подвал */
+.foot{margin-top:104px;background:var(--night);color:#B9C4CF;padding:56px 0 120px;font-size:15px}
+.foot .grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:32px}
+.foot h4{color:#fff;font-size:15px;margin:0 0 12px;font-weight:600}
+.foot a{color:#E3E8ED;text-decoration:none;display:inline-block;padding:4px 0}
+.foot a:hover{color:var(--gold)}
+.foot .brand{display:flex;gap:16px;align-items:flex-start}
+.foot .brand img{width:48px;height:auto;flex:none}
+.foot ul{list-style:none;margin:0;padding:0}
+.foot .bottom{margin-top:36px;padding-top:20px;border-top:1px solid #2C3846;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:13.5px;color:#8B98A6}
 
-/* диалог заявки */
-dialog{border:0;padding:0;border-radius:var(--r-l);width:min(460px,calc(100vw - 32px));box-shadow:0 40px 80px -20px rgba(15,23,34,.5);color:var(--night)}
+/* окно заявки */
+dialog{border:0;padding:0;border-radius:var(--r-l);width:min(480px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;box-shadow:0 40px 80px -20px rgba(15,23,34,.5);color:var(--night);overscroll-behavior:contain}
 dialog::backdrop{background:rgba(15,23,34,.45);backdrop-filter:blur(4px)}
 dialog[open]{animation:pop .35s var(--ease)}
 @keyframes pop{from{opacity:0;transform:translateY(16px) scale(.98)}}
 .dlg{padding:26px}
-.dlg h3{font-size:22px;margin-bottom:6px}
+.dlg h3{font-size:22px;margin-bottom:6px;padding-right:40px}
 .dlg .sub{color:var(--steel);font-size:15px;margin-bottom:16px}
-.msg{background:var(--snow);border-radius:var(--r-m);padding:14px 16px;font-size:15.5px;white-space:pre-line;border:1px solid var(--line)}
-.dlg .acts{display:grid;gap:8px;margin-top:18px}
-.dlg .x{position:absolute;right:14px;top:14px;width:36px;height:36px;border-radius:50%;border:0;background:var(--snow);cursor:pointer;font-size:20px;line-height:1}
+.msg{background:var(--snow);border-radius:var(--r-m);padding:14px 16px;font-size:15.5px;border:1px solid var(--line)}
+.opts{display:grid;gap:12px;margin-top:16px}
+.opts .lbl{font-size:13.5px;color:var(--steel);margin-bottom:6px}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+.pills label{position:relative}
+.pills input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.pills span{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line2);font-size:14.5px;font-weight:500}
+.pills input:checked+span{background:var(--night);border-color:var(--night);color:#fff}
+.pills input:focus-visible+span{outline:2px solid var(--night);outline-offset:2px}
+.dlg .acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}
+.dlg .acts .btn.gold{grid-column:1/-1}
+.dlg .x{position:absolute;right:14px;top:14px;width:40px;height:40px;border-radius:50%;border:0;background:var(--snow);cursor:pointer;font-size:22px;line-height:1}
+.cb{margin-top:20px;padding-top:18px;border-top:1px dashed var(--line2)}
+.cb h4{margin:0 0 10px;font-size:16px}
+.cb .fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cb input[type=text],.cb input[type=tel]{width:100%;min-height:48px;border-radius:12px;border:1.5px solid var(--line2);padding:0 14px;background:var(--white);font-size:16px}
+.cb input:focus{outline:none;border-color:var(--night)}
+.cb .agree{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--steel);margin:12px 0}
+.cb .agree input{width:20px;height:20px;margin:0;flex:none;accent-color:var(--night)}
+.cb .err{color:#B3261E;font-size:13.5px;margin:-4px 0 10px;display:none}
+.cb .err.on{display:block}
+.cb .btn{width:100%}
+.cb .ok{display:none;background:#EAF6EC;border-radius:var(--r-m);padding:14px 16px;font-size:15px}
+.cb.done form{display:none}.cb.done .ok{display:block}
+.cb .demo{font-size:12.5px;color:var(--steel);margin-top:6px}
 
-/* мобильная панель */
+/* нижняя панель на телефоне */
 .dock{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:50;display:none;align-items:center;gap:12px;background:var(--night);color:#fff;border-radius:18px;padding:10px 10px 10px 18px;box-shadow:0 20px 40px -16px rgba(15,23,34,.6);transform:translateY(140%);transition:transform .4s var(--ease)}
 .dock.on{transform:none}
 .dock .s{flex:1;font-size:13px;color:#9AA7B4;line-height:1.25}
@@ -297,8 +398,8 @@ dialog[open]{animation:pop .35s var(--ease)}
 .flag{position:fixed;left:12px;bottom:12px;z-index:60;font-size:12px;font-weight:600;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:6px 9px;color:var(--steel)}
 
 /* ---------- адаптив ---------- */
+@media (max-width:1180px){ .top .tel{display:none} .nav{gap:18px;font-size:15px} }
 @media (max-width:1080px){
-  .nav{display:none}
   .hero .wrap{grid-template-columns:minmax(0,1fr);gap:28px}
   .stage{min-height:0;display:grid;grid-template-columns:minmax(0,1fr);perspective:none}
   .stage .photo{position:relative;inset:auto;width:100%;height:280px;order:2;margin-top:16px;animation:none;clip-path:none}
@@ -306,39 +407,73 @@ dialog[open]{animation:pop .35s var(--ease)}
   .pass-wrap{position:relative;width:100%;max-width:520px;animation:none}
   .pass{transform:none}
   .sec-h{grid-template-columns:1fr;gap:14px}
-  .bento{grid-template-columns:repeat(6,1fr)}
-  .t-gear{grid-column:span 6;grid-row:span 3}.t-spec,.t-coach,.t-forest,.t-care{grid-column:span 3}
-  .t-forest{min-height:300px}
+  .bento{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .t-gear{grid-column:1;grid-row:1}.t-forest{grid-column:2;grid-row:1;min-height:420px}
+  .t-spec{grid-column:1;grid-row:2}.t-coach{grid-column:2;grid-row:2}.t-care{grid-column:1/-1;grid-row:3}
   .steps{grid-template-columns:1fr;gap:26px}
   .steps:before,.steps:after{left:21px;right:auto;top:0;bottom:0;width:2px;height:auto}
   .steps:after{transform-origin:50% 0;transform:scaleY(1)}
   @supports (animation-timeline: view()){.steps:after{transform:scaleY(0);animation:growy linear both;animation-timeline:view();animation-range:entry 20% cover 60%}@keyframes growy{to{transform:scaleY(1)}}}
   .steps li{padding:0 0 0 64px;min-height:44px}
   .gift{grid-template-columns:1fr;padding:32px 22px;gap:28px}
-  .deals{grid-template-columns:1fr}
   .trust{grid-template-columns:1fr}.photos img{min-height:200px}
-  .qa{grid-template-columns:1fr;gap:28px}
+  .reviews{grid-template-columns:1fr}
+  .qa{grid-template-columns:1fr;grid-template-areas:"h" "list" "rules";gap:20px}
   .where{grid-template-columns:1fr}
+  .foot .grid{grid-template-columns:1fr 1fr}
   .dock{display:flex}
   .flag{top:auto;bottom:calc(84px + env(safe-area-inset-bottom));left:12px;font-size:11px}
 }
+/* планшет и небольшой ноутбук: пропуск и фото рядом, а не одна колонка с пустой половиной */
+@media (min-width:761px) and (max-width:1080px){
+  .stage{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:stretch}
+  .stage .photo{height:auto;min-height:100%;margin-top:0}
+  .pass-wrap{max-width:none}
+}
+@media (max-width:900px){
+  .nav{display:none}
+  .menu-btn{display:grid}
+  .top .wrap{gap:12px}
+}
 @media (max-width:640px){
   .wrap{padding:0 18px}
-  .top .wrap{height:60px;gap:14px}
-  .top .tel{display:none}
-  .snow-btn{width:38px;height:38px}
+  .top .wrap{height:60px}
   .mark{width:52px}.mark .badge{width:52px;top:6px}
-  .top.scrolled .mark .badge{width:34px;top:4px}
-  .top .btn{min-height:42px;padding:0 16px;font-size:15px}
-  .hero{padding:44px 0 20px}
+  .top.scrolled .mark .badge,.top.menu-open .mark .badge{width:34px;top:4px}
+  .top .btn{min-height:44px;padding:0 16px;font-size:15px}
+  .hero{padding:40px 0 20px}
   .hero h1{font-size:clamp(30px,10.4vw,44px)}
-  .bento{grid-template-columns:1fr}
-  .t-gear,.t-spec,.t-coach,.t-forest,.t-care{grid-column:auto;grid-row:auto}
-  .t-gear img{height:320px;flex:none}
+  .hero .lead{margin:16px 0 20px}
+  .note-ny{margin-bottom:18px;font-size:13.5px}
+  /* плашки — одной прокручиваемой строкой, чтобы пропуск поднялся выше */
+  .facts{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:0 18px 2px}
+  .facts::-webkit-scrollbar{display:none}
+  .facts li{flex:none}
+  .snow-toggle{margin-top:10px}
+  /* длинные блоки — горизонтальными лентами */
+  .bento,.deals-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -18px;padding:0 18px 8px;scrollbar-width:none}
+  .bento::-webkit-scrollbar,.deals-row::-webkit-scrollbar{display:none}
+  .bento>.tile,.deals-row>.deal{flex:0 0 84%;scroll-snap-align:start}
+  .t-gear img{height:240px;min-height:0;flex:none}
+  .t-forest{min-height:0;height:auto}
+  .t-care{flex-direction:column;align-items:flex-start;gap:12px}
+  .t-care ul{flex-direction:column;gap:8px}
+  .swipe{display:block}
+  .t-forest{min-height:340px}
+  .mnav{top:60px}
+  .gcard{grid-template-columns:1fr;padding:18px}
+  .gcard .p{grid-row:auto;grid-column:1;font-size:22px;margin-top:6px}
   .photos{grid-template-columns:1fr 1fr}.photos img:nth-child(3){display:none}
   .score .n{font-size:72px}
   .sec{padding-top:76px}
   .pass-head{padding:30px 18px 14px}.pass-body{padding:14px 18px 4px}.pass-foot,.pass-cta{padding-left:18px;padding-right:18px}
+  .foot .grid{grid-template-columns:1fr}
+  .cb .fields{grid-template-columns:1fr}
+  /* окно заявки — нижняя шторка у большого пальца */
+  dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:22px 22px 0 0;max-height:92dvh;padding-bottom:env(safe-area-inset-bottom)}
+  dialog[open]{animation:sheet .35s var(--ease)}
+  @keyframes sheet{from{transform:translateY(100%)}}
+  .dlg{padding:22px 18px 24px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
@@ -349,6 +484,7 @@ dialog[open]{animation:pop .35s var(--ease)}
 </head>
 <body>
 <a class="sr" href="#book">Перейти к бронированию</a>
+<div class="concept-bar">Концепт редизайна, не официальный сайт</div>
 <header class="top" id="top">
   <div class="wrap">
     <a class="mark" href="#top"><img class="badge" src="img/badge.webp" alt="ENDUROMIR — наверх" width="155" height="240"></a>
@@ -356,11 +492,15 @@ dialog[open]{animation:pop .35s var(--ease)}
       <a href="#inside">Что входит</a><a href="#how">Как проходит</a><a href="#gift">Подарок</a><a href="#faq">Вопросы</a><a href="#where">Как добраться</a>
     </nav>
     <span class="sp"></span>
-    <button class="snow-btn" type="button" id="snowBtn" aria-pressed="true" title="Снег"><span class="sr">Снег</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 2.5v19M3.8 7.25l16.4 9.5M3.8 16.75l16.4-9.5M9.5 4 12 6.3 14.5 4M9.5 20 12 17.7 14.5 20M4.3 10.3l3.2-.9-.9-3.2M19.7 13.7l-3.2.9.9 3.2M4.3 13.7l3.2.9-.9 3.2M19.7 10.3l-3.2-.9.9-3.2"/></svg></button>
     <a class="tel" href="tel:+79035457718">+7 903 545-77-18</a>
+    <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="mnav"><span class="sr">Меню</span><svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
     <a class="btn gold" href="#book">Забронировать</a>
   </div>
 </header>
+<div class="mnav" id="mnav" hidden>
+  <nav aria-label="Разделы"><a href="#inside">Что входит</a><a href="#how">Как проходит</a><a href="#gift">Подарок</a><a href="#faq">Вопросы</a><a href="#where">Как добраться</a></nav>
+  <div class="mn-contacts"><a class="btn dark" href="tel:+79035457718">Позвонить</a><a class="btn ghost" href="https://t.me/Anvivanov2" target="_blank" rel="noopener">Telegram</a></div>
+</div>
 
 <main>
 <section class="hero" aria-labelledby="h1">
@@ -369,17 +509,18 @@ dialog[open]{animation:pop .35s var(--ease)}
     <div>
       <span class="note-ny"><b>Каникулы</b>31 декабря – 10 января: бронируйте заранее</span>
       <h1 id="h1">Сноубайк с&nbsp;инструктором</h1>
-      <p class="lead">40 минут от МКАД, Домодедовский район. Опыт и права не нужны: подберём экипировку и технику, инструктор научит и проведёт по маршруту. Всё это уже в цене.</p>
+      <p class="lead"><b>Можно без опыта и прав</b> — научим на месте. 40 минут от МКАД, экипировка и маршрут уже в цене.</p>
       <ul class="facts">
-        <li><a class="rate-link" href="https://yandex.ru/maps/org/80648340660/reviews/" target="_blank" rel="noopener" style="display:flex;gap:8px;align-items:center"><svg class="star" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.8l2.5 5.2 5.7.8-4.1 4 1 5.6L10 14.8l-5.1 2.6 1-5.6-4.1-4 5.7-.8z"/></svg><span><b>5,0</b> в Яндексе</span></a></li>
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 5.5V10l3 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>от 4 000 ₽ за час</li>
+        <li class="link"><a class="rate-link" href="https://yandex.ru/maps/org/80648340660/reviews/" target="_blank" rel="noopener"><svg class="star" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.8l2.5 5.2 5.7.8-4.1 4 1 5.6L10 14.8l-5.1 2.6 1-5.6-4.1-4 5.7-.8z"/></svg><span><b>5,0</b> в Яндексе</span></a></li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 5.5V10l3 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>от 4&nbsp;000 ₽ за час</li>
         <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5 16 5v5c0 3.6-2.6 6.4-6 7.5C6.6 16.4 4 13.6 4 10V5z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Экипировка в цене</li>
         <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="6" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4.5 17c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Без прав и опыта</li>
       </ul>
+      <button class="snow-toggle" type="button" data-snow-toggle aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 2.5v19M3.8 7.25l16.4 9.5M3.8 16.75l16.4-9.5M9.5 4 12 6.3 14.5 4M9.5 20 12 17.7 14.5 20"/></svg><span>Выключить снег</span></button>
     </div>
 
     <div class="stage" id="book">
-      <figure class="photo"><img src="img/rider-field.webp" alt="Райдер на сноубайке на заснеженном поле" width="800" height="1067" fetchpriority="high"></figure>
+      <figure class="photo"><img src="img/rider-field.webp" srcset="img/rider-field-480.webp 480w, img/rider-field.webp 800w" sizes="(max-width:760px) 100vw, (max-width:1080px) 50vw, 420px" alt="Райдер на сноубайке на заснеженном поле" width="800" height="1067" fetchpriority="high"></figure>
 
       <div class="pass-wrap" id="passWrap">
         <form class="pass" id="pass" aria-label="Бронирование катания" novalidate>
@@ -393,7 +534,12 @@ dialog[open]{animation:pop .35s var(--ease)}
           <div class="pass-body">
             <div class="row" id="rowDate">
               <div class="row-h"><span>Дата</span><b id="dateLabel"></b></div>
-              <div class="dates" id="dates" role="radiogroup" aria-label="Дата катания"></div>
+              <div class="dates-wrap">
+                <button class="dnav prev" type="button" id="dPrev" aria-label="Предыдущие даты">‹</button>
+                <div class="dates" id="dates" role="radiogroup" aria-label="Дата катания"></div>
+                <button class="dnav next" type="button" id="dNext" aria-label="Следующие даты">›</button>
+              </div>
+              <div class="legend" id="legend"><i aria-hidden="true"></i>новогодние каникулы</div>
             </div>
             <div class="row">
               <div class="row-h"><span id="pplLabel">Сколько вас</span></div>
@@ -402,6 +548,7 @@ dialog[open]{animation:pop .35s var(--ease)}
                 <output id="ppl" aria-live="polite">2 человека</output>
                 <button type="button" id="plus" aria-label="Больше людей">+</button>
               </div>
+              <p class="hint" id="hint6">Больше 6 человек? Соберём заезд для компании — <a href="https://t.me/Anvivanov2" target="_blank" rel="noopener">напишите нам</a>.</p>
             </div>
             <div class="row">
               <div class="row-h"><span>Сколько катаемся</span></div>
@@ -435,28 +582,29 @@ dialog[open]{animation:pop .35s var(--ease)}
       <h2 id="h-in">В цену уже входит всё, что нужно для первого заезда</h2>
       <p>Приезжаете в удобной тёплой одежде. Остальное — сноубайк, защита, инструктор и маршрут — на нас.</p>
     </div>
+    <p class="swipe" aria-hidden="true">Листайте карточки вбок</p>
     <div class="bento">
       <article class="tile t-gear">
-        <img src="img/rider-gear.webp" alt="Райдер в полной мотоэкипировке рядом со сноубайком" width="800" height="1067" loading="lazy">
+        <img src="img/rider-gear.webp" srcset="img/rider-gear-480.webp 480w, img/rider-gear.webp 800w" sizes="(max-width:640px) 84vw, (max-width:1080px) 50vw, 400px" alt="Райдер в полной мотоэкипировке рядом со сноубайком" width="800" height="1067" loading="lazy">
         <div class="cap"><h3>Полная мотоэкипировка</h3><p>Чистая, подбираем индивидуально по росту и размеру. Под неё советуем флис и термобельё.</p></div>
+      </article>
+      <article class="tile t-forest">
+        <img src="img/bike-forest.webp" srcset="img/bike-forest-480.webp 480w, img/bike-forest.webp 800w" sizes="(max-width:640px) 84vw, (max-width:1080px) 50vw, 400px" alt="Сноубайк в еловом лесу" width="800" height="1067" loading="lazy">
+        <div class="cap"><h3>Маршрут специально для вас</h3><p>Проложим интересный маршрут, в том числе по глубокому снегу.</p></div>
       </article>
       <article class="tile t-spec">
         <h3>Сноубайк Rockot R5</h3>
-        <p>Мотоцикл эндуро, у которого вместо колёс лыжа спереди и гусеница сзади. Подходит новичкам и опытным.</p>
+        <p>Эндуро, у которого вместо колёс лыжа и гусеница. Подходит новичкам и опытным.</p>
         <div class="spec">
-          <div><b>250</b><span>см³, объём двигателя</span></div>
+          <div><b>250</b><span>см³, двигатель</span></div>
           <div><b>21</b><span>л. с., мощность</span></div>
           <div><b>70</b><span>км/ч, максимум</span></div>
-          <div><b>22</b><span>см, ширина гусеницы</span></div>
+          <div><b>22</b><span>см, гусеница</span></div>
         </div>
       </article>
       <article class="tile t-coach">
         <h3>Инструктор рядом весь заезд</h3>
         <p>Расскажет тонкости управления, научит на практике и поедет с вами по маршруту. Отдельно за обучение платить не нужно.</p>
-      </article>
-      <article class="tile t-forest">
-        <img src="img/bike-forest.webp" alt="Сноубайк в еловом лесу" width="800" height="1067" loading="lazy">
-        <div class="cap"><h3>Маршрут специально для вас</h3><p>Проложим интересный маршрут, в том числе по глубокому снегу.</p></div>
       </article>
       <article class="tile t-care">
         <h3>После каждого заезда</h3>
@@ -510,11 +658,13 @@ dialog[open]{animation:pop .35s var(--ease)}
       <p>Скидки, праздники на базе и другая техника.</p>
     </div>
     <div class="deals">
-      <article class="deal"><span class="v">−10%</span><h3>В день рождения</h3><p>Скидка действует за два дня до даты, в сам день и два дня после.</p></article>
-      <article class="deal"><span class="v">10-й час</span><h3>бесплатно</h3><p>Копите моточасы: каждый десятый час аренды — в подарок.</p></article>
-      <article class="deal"><h3>Праздник на базе</h3><p>Места хватает, чтобы поставить шатёр и пожарить шашлыки. По запросу организуем профессионального фотографа.</p></article>
-      <article class="deal summer">
-        <h3>Ещё у нас: эндуро, питбайки и квадроциклы</h3>
+      <div class="deals-row">
+        <article class="deal"><span class="v">−10%</span><h3>В день рождения</h3><p>Скидка действует за два дня до даты, в сам день и два дня после.</p></article>
+        <article class="deal"><span class="v">10-й час</span><h3>бесплатно</h3><p>Копите моточасы: каждый десятый час аренды — в подарок.</p></article>
+        <article class="deal"><h3>Праздник на базе</h3><p>Места хватает, чтобы поставить шатёр и пожарить шашлыки. По запросу организуем профессионального фотографа.</p></article>
+      </div>
+      <details class="summer" id="summer">
+        <summary>Ещё у нас: эндуро, питбайки и квадроциклы<i aria-hidden="true"></i></summary>
         <ul>
           <li><b>4 000 ₽</b> за час, <b>6 000 ₽</b> за 2 часа, от двух человек</li>
           <li><b>20 000 ₽</b> абонемент на 5 занятий по 2 часа, <b>40 000 ₽</b> на 10 занятий</li>
@@ -522,7 +672,7 @@ dialog[open]{animation:pop .35s var(--ease)}
           <li><b>1 500 ₽</b> — камера GoPro на заезд</li>
           <li>Тур выходного дня: для групп до 5 человек привезём мотоциклы в согласованное место</li>
         </ul>
-      </article>
+      </details>
     </div>
   </div>
 </section>
@@ -540,36 +690,35 @@ dialog[open]{animation:pop .35s var(--ease)}
         <a class="btn dark" href="https://yandex.ru/maps/org/80648340660/reviews/" target="_blank" rel="noopener">Читать отзывы</a>
       </div>
       <div class="photos">
-        <img src="img/rider-seat.webp" alt="Райдер на сноубайке в лесу" width="800" height="1067" loading="lazy">
-        <img src="img/two-bikes.webp" alt="Сноубайк и мотоцикл на лесной поляне" width="800" height="1067" loading="lazy">
-        <img src="img/track-close.webp" alt="Гусеница сноубайка крупным планом" width="800" height="1067" loading="lazy">
+        <img src="img/rider-seat.webp" srcset="img/rider-seat-480.webp 480w, img/rider-seat.webp 800w" sizes="(max-width:640px) 50vw, 240px" alt="Райдер на сноубайке в лесу" width="800" height="1067" loading="lazy">
+        <img src="img/two-bikes.webp" srcset="img/two-bikes-480.webp 480w, img/two-bikes.webp 800w" sizes="(max-width:640px) 50vw, 240px" alt="Сноубайк и мотоцикл на лесной поляне" width="800" height="1067" loading="lazy">
+        <img src="img/track-close.webp" srcset="img/track-close-480.webp 480w, img/track-close.webp 800w" sizes="240px" alt="Гусеница сноубайка крупным планом" width="800" height="1067" loading="lazy">
       </div>
     </div>
+    <ul class="reviews" id="reviews" hidden></ul>
   </div>
 </section>
 
 <section class="sec" id="faq" aria-labelledby="h-faq">
   <div class="wrap qa">
-    <div>
-      <h2 id="h-faq" style="font-size:clamp(30px,3.2vw,44px);line-height:1.08;margin-bottom:24px">Частые вопросы</h2>
-      <div class="rules">
-        <h3>Важно знать заранее</h3>
-        <ul>
-          <li><b>Предоплата 500 ₽</b> с участника, при отмене не возвращается.</li>
-          <li><b>Только трезвыми.</b> С алкогольным или наркотическим опьянением к управлению не допускаем.</li>
-          <li><b>Здоровье.</b> Нельзя с заболеваниями сердечно-сосудистой и нервной системы: на трассе трясёт.</li>
-          <li><b>Технику выдаём по опыту,</b> росту и весу райдера.</li>
-          <li><b>Если что-то сломается,</b> возмещается стоимость детали.</li>
-        </ul>
-      </div>
-    </div>
-    <div>
+    <h2 class="qa-h" id="h-faq">Частые вопросы</h2>
+    <div class="qa-list">
       <details name="faq"><summary>Нужно ли водительское удостоверение?<i aria-hidden="true"></i></summary><p>Нет. Сноубайк — спортивный инвентарь, он не предназначен для дорог общего пользования, поэтому права не нужны.</p></details>
       <details name="faq"><summary>Я никогда не ездил на сноубайке. Получится?<i aria-hidden="true"></i></summary><p>Опыт приветствуется, но не обязателен: сноубайк подходит для любого уровня подготовки. Инструктор научит и будет рядом на маршруте.</p></details>
       <details name="faq"><summary>Как одеться?<i aria-hidden="true"></i></summary><p>Удобная одежда, которая не сковывает движения. Зимой — флисовая толстовка и термобельё. Защитную экипировку даём мы.</p></details>
       <details name="faq"><summary>Обучение оплачивается отдельно?<i aria-hidden="true"></i></summary><p>Нет, обучение входит в катание. Учимся на практике в процессе поездки.</p></details>
       <details name="faq"><summary>Можно приехать без записи?<i aria-hidden="true"></i></summary><p>Можно, но не советуем: скорее всего, вся техника будет занята. Лучше забронировать дату.</p></details>
       <details name="faq"><summary>Как оформить подарочный сертификат?<i aria-hidden="true"></i></summary><p>Нужны имя и контакты получателя. Если это сюрприз, сообщите рост, размер обуви и одежды и есть ли опыт вождения.</p></details>
+    </div>
+    <div class="rules">
+      <h3>Важно знать заранее</h3>
+      <ul>
+        <li><b>Предоплата 500 ₽</b> с участника, при отмене не возвращается.</li>
+        <li><b>Только трезвыми.</b> С алкогольным или наркотическим опьянением к управлению не допускаем.</li>
+        <li><b>Здоровье.</b> Нельзя с заболеваниями сердечно-сосудистой и нервной системы: на трассе трясёт.</li>
+        <li><b>Технику выдаём по опыту,</b> росту и весу райдера.</li>
+        <li><b>Если что-то сломается,</b> возмещается стоимость детали.</li>
+      </ul>
     </div>
   </div>
 </section>
@@ -578,7 +727,11 @@ dialog[open]{animation:pop .35s var(--ease)}
   <div class="wrap">
     <div class="sec-h"><h2 id="h-where">Как добраться</h2><p>40 минут от МКАД, Домодедовский район.</p></div>
     <div class="where">
-      <div class="map"><iframe title="Карта: база Эндуро Мир" loading="lazy" src="https://yandex.ru/map-widget/v1/?ll=37.954000%2C55.339562&amp;z=12&amp;pt=37.954000%2C55.339562%2Cpm2gnm"></iframe></div>
+      <div class="map" id="map">
+        <img src="img/map.webp" alt="Карта: база Эндуро Мир у трасс А-113 и А-107, юго-восточнее аэропорта Домодедово" width="720" height="480" loading="lazy">
+        <button class="btn gold map-btn" type="button" id="mapBtn">Показать интерактивную карту</button>
+        <a class="attr" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a>
+      </div>
       <div class="addr">
         <h3>Московская область, Домодедовский район, клуб «Русский осётр»</h3>
         <p>Координаты: 55.339562, 37.954000. Рядом можно отлично порыбачить.</p>
@@ -589,6 +742,7 @@ dialog[open]{animation:pop .35s var(--ease)}
         <div class="contacts">
           <a href="tel:+79035457718">+7 903 545-77-18</a>
           <a href="https://t.me/Anvivanov2" target="_blank" rel="noopener">Telegram</a>
+          <a href="https://wa.me/79035457718" target="_blank" rel="noopener">WhatsApp</a>
           <a href="mailto:enduromir@mail.ru">enduromir@mail.ru</a>
         </div>
       </div>
@@ -597,10 +751,15 @@ dialog[open]{animation:pop .35s var(--ease)}
 </section>
 </main>
 
-<footer>
+<footer class="foot">
   <div class="wrap">
-    <span>Эндуро Мир — прокат сноубайков и эндуро в Подмосковье</span>
-    <a href="https://enduromir.ru/politics" target="_blank" rel="noopener">Политика конфиденциальности</a>
+    <div class="grid">
+      <div class="brand"><img src="img/badge.webp" alt="" width="155" height="240" loading="lazy"><p>Эндуро Мир — прокат сноубайков и эндуро в Подмосковье. Домодедовский район, клуб «Русский осётр».</p></div>
+      <div><h4>Связаться</h4><ul><li><a href="tel:+79035457718">+7 903 545-77-18</a></li><li><a href="https://t.me/Anvivanov2" target="_blank" rel="noopener">Telegram</a></li><li><a href="https://wa.me/79035457718" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="mailto:enduromir@mail.ru">enduromir@mail.ru</a></li></ul></div>
+      <div><h4>Разделы</h4><ul><li><a href="#book">Забронировать</a></li><li><a href="#gift">Подарочный сертификат</a></li><li><a href="#faq">Вопросы</a></li><li><a href="#where">Как добраться</a></li></ul></div>
+      <div><h4>Документы</h4><ul><li><a href="https://enduromir.ru/politics" target="_blank" rel="noopener">Политика конфиденциальности</a></li></ul></div>
+    </div>
+    <div class="bottom"><span>© Эндуро Мир</span><span>Концепт редизайна, не официальный сайт</span></div>
   </div>
 </footer>
 
@@ -613,41 +772,109 @@ dialog[open]{animation:pop .35s var(--ease)}
   <div class="dlg">
     <button class="x" type="button" data-close aria-label="Закрыть">×</button>
     <h3 id="dlgH">Ваша заявка готова</h3>
-    <p class="sub">Отправьте её в Telegram или позвоните: подтвердим дату, время и предоплату.</p>
+    <p class="sub">Отправьте её удобным способом — подтвердим дату, время и предоплату.</p>
     <div class="msg" id="msg"></div>
+    <div class="opts" id="opts">
+      <div><div class="lbl">Опыт вождения</div><div class="pills" role="radiogroup" aria-label="Опыт вождения">
+        <label><input type="radio" name="exp" value="без опыта"><span>Нет опыта</span></label>
+        <label><input type="radio" name="exp" value="немного катался"><span>Немного</span></label>
+        <label><input type="radio" name="exp" value="уверенно езжу на мотоцикле"><span>Уверенно</span></label>
+      </div></div>
+      <div id="timeRow"><div class="lbl">Когда удобнее</div><div class="pills" role="radiogroup" aria-label="Время">
+        <label><input type="radio" name="tod" value="утром"><span>Утро</span></label>
+        <label><input type="radio" name="tod" value="днём"><span>День</span></label>
+        <label><input type="radio" name="tod" value="вечером"><span>Вечер</span></label>
+      </div></div>
+    </div>
     <div class="acts">
       <a class="btn gold" id="tgLink" href="#" target="_blank" rel="noopener">Отправить в Telegram</a>
-      <a class="btn ghost" href="tel:+79035457718">Позвонить +7 903 545-77-18</a>
+      <a class="btn ghost" id="waLink" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn ghost" href="tel:+79035457718">Позвонить</a>
+    </div>
+    <div class="cb" id="cb">
+      <h4>Или оставьте телефон — перезвоним</h4>
+      <form id="cbForm" novalidate>
+        <div class="fields">
+          <input type="text" name="name" autocomplete="name" placeholder="Имя" aria-label="Имя" required>
+          <input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 900 000-00-00" aria-label="Телефон" required>
+        </div>
+        <label class="agree"><input type="checkbox" name="agree" required><span>Согласен на обработку персональных данных по <a href="https://enduromir.ru/politics" target="_blank" rel="noopener">политике конфиденциальности</a></span></label>
+        <p class="err" id="cbErr" role="alert"></p>
+        <button class="btn dark" type="submit">Перезвоните мне</button>
+      </form>
+      <div class="ok" role="status">Спасибо! Перезвоним, чтобы подтвердить дату.<p class="demo">Концепт: в рабочей версии заявка уйдёт владельцу через форму Tilda.</p></div>
     </div>
   </div>
 </dialog>
 
-<div class="flag">Концепт редизайна, не официальный сайт</div>
 
 <script>
+/* Отзывы гостей. Выводятся ТОЛЬКО отзывы с оценкой 5 — остальные на странице не показываются.
+   Формат: { name: 'Имя', date: 'январь 2026', rating: 5, text: '…' }. Тексты — только реальные, с разрешения авторов. */
+const REVIEWS = [];
+(() => {
+  const list = document.getElementById('reviews');
+  const five = REVIEWS.filter(r => Number(r.rating) === 5 && r.text && r.text.trim());
+  if (!five.length) return;
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  list.innerHTML = five.slice(0, 6).map(r => `<li class="review"><div class="stars" aria-label="5 из 5">★★★★★</div><p>${esc(r.text)}</p><footer>${esc(r.name)}${r.date ? ', ' + esc(r.date) : ''}</footer></li>`).join('');
+  list.hidden = false;
+})();
+
 (() => {
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
   const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const PRICE = { 1: 4000, 2: 7000 }, SOLO = 9000, PRE = 500;
+  const PRICE = { 1: 4000, 2: 7000 }, SOLO = 9000, PRE = 500, MAXP = 6;
   const GIFT = { '1': ['Час на сноубайке', 4000, '1 час'], '2': ['Два часа на сноубайке', 7000, '2 часа'], 'solo': ['Индивидуальная тренировка, 2 часа', 9000, 'Индивидуально'] };
-  const st = { mode: 'self', date: null, ppl: 2, dur: 1, gift: '2' };
-  const fmt = n => n.toLocaleString('ru-RU').replace(/ /g, ' ');
+  const st = { mode: 'self', date: null, custom: null, ppl: 2, dur: 1, gift: '2' };
+  const fmt = n => n.toLocaleString('ru-RU').replace(/[  ]/g, ' ');
   const plural = (n, a, b, c) => { const m10 = n % 10, m100 = n % 100; return m10 === 1 && m100 !== 11 ? a : (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14) ? b : c); };
   const people = n => `${n} ${plural(n, 'человек', 'человека', 'человек')}`;
 
-  /* даты: 14 дней вперёд по Москве */
+  /* даты: 60 дней вперёд по Москве + «Другая дата» */
   const WD = ['вс', 'пн', 'вт', 'ср', 'чт', 'пт', 'сб'], MON = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
+  const MONN = ['январь', 'февраль', 'март', 'апрель', 'май', 'июнь', 'июль', 'август', 'сентябрь', 'октябрь', 'ноябрь', 'декабрь'];
   const msk = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Moscow' }));
   const days = [];
-  for (let i = 1; i <= 14; i++) { const d = new Date(msk); d.setDate(msk.getDate() + i); days.push(d); }
+  for (let i = 1; i <= 60; i++) { const d = new Date(msk); d.setDate(msk.getDate() + i); days.push(d); }
   const isHol = d => (d.getMonth() === 11 && d.getDate() === 31) || (d.getMonth() === 0 && d.getDate() <= 10);
-  $('#dates').innerHTML = days.map((d, i) => {
+  const firstWeekend = days.findIndex(d => d.getDay() === 6 || d.getDay() === 0);
+  st.date = firstWeekend < 0 ? 0 : firstWeekend;
+  const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  const maxD = new Date(msk); maxD.setDate(msk.getDate() + 180);
+  let html = '';
+  days.forEach((d, i) => {
+    if (i === 0 || d.getDate() === 1) html += `<span class="mon" aria-hidden="true">${MONN[d.getMonth()]}</span>`;
     const we = d.getDay() === 0 || d.getDay() === 6;
-    return `<label class="chip${we ? ' we' : ''}${isHol(d) ? ' hol' : ''}"><input type="radio" name="date" value="${i}"${i === firstWeekend() ? ' checked' : ''} aria-label="${WD[d.getDay()]}, ${d.getDate()} ${MON[d.getMonth()]}${isHol(d) ? ', каникулы' : ''}"><span>${WD[d.getDay()]}<b>${d.getDate()}</b></span></label>`;
-  }).join('');
-  function firstWeekend() { const i = days.findIndex(d => d.getDay() === 6 || d.getDay() === 0); return i < 0 ? 0 : i; }
-  st.date = firstWeekend();
-  const dateText = i => { const d = days[i]; return `${WD[d.getDay()]}, ${d.getDate()} ${MON[d.getMonth()]}`; };
+    html += `<label class="chip${we ? ' we' : ''}${isHol(d) ? ' hol' : ''}"><input type="radio" name="date" value="${i}"${i === st.date ? ' checked' : ''} aria-label="${WD[d.getDay()]}, ${d.getDate()} ${MON[d.getMonth()]}${isHol(d) ? ', новогодние каникулы' : ''}"><span>${WD[d.getDay()]}<b>${d.getDate()}</b></span></label>`;
+  });
+  html += `<label class="chip other" id="otherChip"><span><b>Другая дата</b></span><input type="date" id="dateInput" min="${iso(days[0])}" max="${iso(maxD)}" aria-label="Выбрать другую дату"></label>`;
+  const datesEl = $('#dates');
+  datesEl.innerHTML = html;
+  $('#legend').classList.toggle('on', days.some(isHol));
+  const dateObj = () => st.custom || days[st.date];
+  const dateText = () => { const d = dateObj(); return `${WD[d.getDay()]}, ${d.getDate()} ${MON[d.getMonth()]}`; };
+
+  /* стрелки ленты дат и прокрутка к выбранной */
+  const dPrev = $('#dPrev'), dNext = $('#dNext');
+  const syncArrows = () => { dPrev.disabled = datesEl.scrollLeft < 4; dNext.disabled = datesEl.scrollLeft + datesEl.clientWidth >= datesEl.scrollWidth - 4; };
+  dPrev.onclick = () => datesEl.scrollBy({ left: -datesEl.clientWidth * .8 });
+  dNext.onclick = () => datesEl.scrollBy({ left: datesEl.clientWidth * .8 });
+  datesEl.addEventListener('scroll', syncArrows, { passive: true });
+  const reveal = el => { const r = el.getBoundingClientRect(), w = datesEl.getBoundingClientRect(), pad = getComputedStyle(dPrev).display === 'none' ? 4 : 44; if (r.left < w.left + pad) datesEl.scrollBy({ left: r.left - w.left - pad }); else if (r.right > w.right - pad) datesEl.scrollBy({ left: r.right - w.right + pad }); };
+
+  /* «Другая дата»: нативный календарь */
+  const dateInput = $('#dateInput'), otherChip = $('#otherChip');
+  dateInput.addEventListener('click', () => { try { dateInput.showPicker(); } catch (e) {} });
+  dateInput.addEventListener('change', () => {
+    if (!dateInput.value) return;
+    const [y, m, d] = dateInput.value.split('-').map(Number);
+    st.custom = new Date(y, m - 1, d);
+    $$('#dates input[name=date]').forEach(r => r.checked = false);
+    otherChip.classList.add('on');
+    otherChip.querySelector('b').textContent = `${st.custom.getDate()} ${MON[st.custom.getMonth()].slice(0, 3)}`;
+    render();
+  });
 
   /* цифры, которые прокручиваются */
   const digits = $('#digits');
@@ -663,7 +890,7 @@ dialog[open]{animation:pop .35s var(--ease)}
   }
 
   function calc() {
-    if (st.mode === 'gift') { const [name, p] = GIFT[st.gift]; return { total: p * st.ppl, line: `${name}${st.ppl > 1 ? ', ' + people(st.ppl) : ''}` }; }
+    if (st.mode === 'gift') { const [name, p] = GIFT[st.gift]; return { total: p * st.ppl, line: `${name}${st.ppl > 1 ? ', ' + st.ppl + ' шт.' : ''}` }; }
     if (st.ppl === 1) return { total: SOLO, line: 'Индивидуальная тренировка, 2 часа', solo: true };
     return { total: PRICE[st.dur] * st.ppl, line: `${people(st.ppl)}, ${st.dur === 1 ? '1 час' : '2 часа'}` };
   }
@@ -671,18 +898,19 @@ dialog[open]{animation:pop .35s var(--ease)}
   function render() {
     const c = calc(), gift = st.mode === 'gift';
     setTotal(c.total);
-    $('#dateLabel').textContent = gift ? '' : dateText(st.date);
+    $('#dateLabel').textContent = gift ? '' : dateText();
     $('#rowDate').hidden = gift;
     $('#ppl').textContent = gift ? `${st.ppl} ${plural(st.ppl, 'сертификат', 'сертификата', 'сертификатов')}` : people(st.ppl);
     $('#pplLabel').textContent = gift ? 'Сколько сертификатов' : 'Сколько вас';
-    $('#minus').disabled = st.ppl <= 1; $('#plus').disabled = st.ppl >= 6;
+    $('#minus').disabled = st.ppl <= 1; $('#plus').disabled = st.ppl >= MAXP;
     $('#hint').classList.toggle('on', !gift && !!c.solo);
+    $('#hint6').classList.toggle('on', !gift && st.ppl >= MAXP);
     const durWrap = $('#dur'), key = gift ? 'gift' : (c.solo ? 'solo' : 'self');
     if (durWrap.dataset.key === key) {
       durWrap.querySelectorAll('input').forEach(i => { i.checked = gift ? i.value === st.gift : +i.value === st.dur; });
     } else if (gift) {
       durWrap.className = 'seg three';
-      durWrap.innerHTML = Object.entries(GIFT).map(([k, [n, p, short]]) => `<label><input type="radio" name="g" value="${k}"${k === st.gift ? ' checked' : ''}><span>${short}<small>${fmt(p)} ₽</small></span></label>`).join('');
+      durWrap.innerHTML = Object.entries(GIFT).map(([k, [, p, short]]) => `<label><input type="radio" name="g" value="${k}"${k === st.gift ? ' checked' : ''}><span>${short}<small>${fmt(p)} ₽</small></span></label>`).join('');
     } else {
       durWrap.className = 'seg';
       durWrap.innerHTML = `<label><input type="radio" name="dur" value="1"${st.dur === 1 && !c.solo ? ' checked' : ''}${c.solo ? ' disabled' : ''}><span>1 час<small>4 000 ₽ с человека</small></span></label><label><input type="radio" name="dur" value="2"${st.dur === 2 || c.solo ? ' checked' : ''}><span>2 часа<small>${c.solo ? '9 000 ₽ индивидуально' : '7 000 ₽ с человека'}</small></span></label>`;
@@ -690,7 +918,7 @@ dialog[open]{animation:pop .35s var(--ease)}
     durWrap.dataset.key = key;
     $('#passTitle').innerHTML = gift ? '<b>Сертификат</b>в подарок' : '<b>Пропуск</b>на катание';
     $('#totalLabel').textContent = gift ? 'Номинал' : c.line;
-    $('#pre').textContent = gift ? 'Оформим после пары сообщений в Telegram' : (st.ppl === 1 ? 'Предоплата при брони — 500 ₽' : `Предоплата ${fmt(PRE * st.ppl)} ₽: по 500 ₽ с участника`);
+    $('#pre').textContent = gift ? 'Оформим за пару сообщений' : (st.ppl === 1 ? 'Предоплата при брони — 500 ₽' : `Предоплата ${fmt(PRE * st.ppl)} ₽: по 500 ₽ с участника`);
     $('#submit').textContent = gift ? 'Оформить сертификат' : 'Забронировать';
     $('#dockLabel').textContent = gift ? 'Сертификат' : c.line;
     $('#dockTotal').textContent = `${fmt(c.total)} ₽`;
@@ -700,13 +928,13 @@ dialog[open]{animation:pop .35s var(--ease)}
   $('#pass').addEventListener('change', e => {
     const t = e.target;
     if (t.name === 'mode') { vt(() => { st.mode = t.value; if (st.mode === 'gift') st.ppl = 1; else st.ppl = Math.max(2, st.ppl); render(); }); return; }
-    if (t.name === 'date') st.date = +t.value;
+    if (t.name === 'date') { st.date = +t.value; st.custom = null; otherChip.classList.remove('on'); otherChip.querySelector('b').textContent = 'Другая дата'; reveal(t.closest('.chip')); }
     if (t.name === 'dur') st.dur = +t.value;
     if (t.name === 'g') st.gift = t.value;
     render();
   });
   $('#minus').onclick = () => { st.ppl = Math.max(1, st.ppl - 1); render(); };
-  $('#plus').onclick = () => { st.ppl = Math.min(6, st.ppl + 1); render(); };
+  $('#plus').onclick = () => { st.ppl = Math.min(MAXP, st.ppl + 1); render(); };
 
   /* сертификаты из блока подарка */
   $$('[data-gift]').forEach(b => b.addEventListener('click', e => {
@@ -715,30 +943,74 @@ dialog[open]{animation:pop .35s var(--ease)}
     $('#book').scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'center' });
   }));
 
-  /* заявка */
-  const dlg = $('#dlg');
+  /* окно заявки: Telegram, WhatsApp, звонок или форма обратного звонка */
+  const dlg = $('#dlg'), root = document.documentElement;
+  const compose = () => {
+    const c = calc(), exp = $('input[name=exp]:checked'), tod = $('input[name=tod]:checked');
+    let t = st.mode === 'gift'
+      ? `Здравствуйте! Хочу подарочный сертификат: ${c.line} — ${fmt(c.total)} ₽.`
+      : `Здравствуйте! Хочу забронировать катание на сноубайке: ${dateText()}${tod ? ', ' + tod.value : ''}, ${c.line} — ${fmt(c.total)} ₽.`;
+    if (exp) t += ` Опыт: ${exp.value}.`;
+    $('#msg').textContent = t;
+    $('#tgLink').href = 'https://t.me/Anvivanov2?text=' + encodeURIComponent(t);
+    $('#waLink').href = 'https://wa.me/79035457718?text=' + encodeURIComponent(t);
+    return t;
+  };
+  $('#opts').addEventListener('change', compose);
   $('#pass').addEventListener('submit', e => {
     e.preventDefault();
-    const c = calc();
-    const text = st.mode === 'gift'
-      ? `Здравствуйте! Хочу подарочный сертификат: ${c.line} — ${fmt(c.total)} ₽.`
-      : `Здравствуйте! Хочу забронировать катание на сноубайке: ${dateText(st.date)}, ${c.line} — ${fmt(c.total)} ₽.`;
-    $('#msg').textContent = text;
-    $('#tgLink').href = 'https://t.me/Anvivanov2?text=' + encodeURIComponent(text);
-    dlg.showModal();
+    $('#timeRow').hidden = st.mode === 'gift';
+    $('#cb').classList.remove('done');
+    compose();
+    dlg.showModal(); root.classList.add('lock');
+    $('#tgLink').focus();
   });
+  dlg.addEventListener('close', () => root.classList.remove('lock'));
   dlg.addEventListener('click', e => { if (e.target === dlg || e.target.closest('[data-close]')) dlg.close(); });
+  $('#cbForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const f = e.target, err = $('#cbErr'), phone = f.phone.value.replace(/\D/g, '');
+    const msg = !f.name.value.trim() ? 'Укажите имя.' : phone.length < 10 ? 'Укажите телефон, например +7 900 000-00-00.' : !f.agree.checked ? 'Нужно согласие на обработку персональных данных.' : '';
+    err.textContent = msg; err.classList.toggle('on', !!msg);
+    if (msg) return;
+    $('#cb').classList.add('done');
+  });
 
-  /* пропуск наклоняется за курсором */
+  /* пропуск слегка наклоняется за курсором; над кнопками и полями — замирает */
   const wrap = $('#passWrap'), pass = $('#pass');
   if (!RM && matchMedia('(hover: hover) and (min-width: 1081px)').matches) {
     wrap.addEventListener('pointermove', e => {
+      const still = e.target.closest('label,button,input,a');
       const r = wrap.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
-      pass.style.setProperty('--ry', `${(x - .5) * 8}deg`); pass.style.setProperty('--rx', `${(.5 - y) * 6}deg`);
-      pass.style.setProperty('--mx', `${x * 100}%`); pass.style.setProperty('--my', `${y * 100}%`); pass.style.setProperty('--sheen', 1);
+      pass.style.setProperty('--ry', still ? '0deg' : `${(x - .5) * 5}deg`); pass.style.setProperty('--rx', still ? '0deg' : `${(.5 - y) * 3}deg`);
+      pass.style.setProperty('--mx', `${x * 100}%`); pass.style.setProperty('--my', `${y * 100}%`); pass.style.setProperty('--sheen', still ? .4 : 1);
     });
     wrap.addEventListener('pointerleave', () => { ['--rx', '--ry'].forEach(p => pass.style.setProperty(p, '0deg')); pass.style.setProperty('--sheen', 0); });
   }
+
+  /* меню на телефоне и планшете */
+  const menuBtn = $('#menuBtn'), mnav = $('#mnav');
+  const setMenu = open => {
+    menuBtn.setAttribute('aria-expanded', open);
+    $('#top').classList.toggle('menu-open', open);
+    if (open) { mnav.style.top = Math.round($('#top').getBoundingClientRect().bottom) + 'px'; mnav.hidden = false; requestAnimationFrame(() => mnav.classList.add('on')); }
+    else { mnav.classList.remove('on'); setTimeout(() => { if (menuBtn.getAttribute('aria-expanded') === 'false') mnav.hidden = true; }, 250); }
+  };
+  menuBtn.addEventListener('click', () => setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'));
+  mnav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && menuBtn.getAttribute('aria-expanded') === 'true') { setMenu(false); menuBtn.focus(); } });
+  document.addEventListener('click', e => { if (menuBtn.getAttribute('aria-expanded') === 'true' && !e.target.closest('#mnav,#menuBtn')) setMenu(false); });
+
+  /* интерактивная карта — только по кнопке; до этого видна статичная */
+  $('#mapBtn').addEventListener('click', () => {
+    const f = document.createElement('iframe');
+    f.title = 'Интерактивная карта: база Эндуро Мир';
+    f.src = 'https://yandex.ru/map-widget/v1/?ll=37.954000%2C55.339562&z=12&pt=37.954000%2C55.339562%2Cpm2gnm';
+    $('#map').appendChild(f); $('#mapBtn').remove();
+  });
+
+  /* прайс эндуро: на компьютере раскрыт, на телефоне свёрнут */
+  if (matchMedia('(min-width: 641px)').matches) $('#summer').open = true;
 
   /* шапка и мобильная панель */
   const top = $('#top'), dock = $('#dock');
@@ -746,23 +1018,24 @@ dialog[open]{animation:pop .35s var(--ease)}
   new IntersectionObserver(([en]) => dock.classList.toggle('on', !en.isIntersecting && en.boundingClientRect.top < 0), { threshold: 0 }).observe($('#pass'));
 
   render();
+  syncArrows();
+  reveal(datesEl.querySelector('input:checked').closest('.chip'));
 })();
 
-/* лёгкий снег в первом экране: canvas, ~40–130 снежинок, пауза вне экрана и в фоне */
+/* лёгкий снег в первом экране: canvas, пауза вне экрана и в фоне, кнопка выключения */
 (() => {
-  const R = document.documentElement, cv = document.getElementById('snow'), btn = document.getElementById('snowBtn');
+  const R = document.documentElement, cv = document.getElementById('snow'), btns = [...document.querySelectorAll('[data-snow-toggle]')];
   const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const c = navigator.connection, save = !!(c && (c.saveData || /2g/.test(c.effectiveType || '')));
   if ((RM || save) && !/snow=on/.test(location.search)) R.dataset.snow = 'off';
   const ctx = cv.getContext('2d');
-  /* спрайт снежинки: белый центр, мягкий сине-серый ореол — видно и на светлом фоне, и на фото */
   const sp = document.createElement('canvas'); sp.width = sp.height = 48;
   { const g = sp.getContext('2d'), gr = g.createRadialGradient(24, 24, 0, 24, 24, 24);
     gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(.26, 'rgba(255,255,255,.96)');
     gr.addColorStop(.42, 'rgba(136,163,184,.8)'); gr.addColorStop(.7, 'rgba(136,163,184,.22)'); gr.addColorStop(1, 'rgba(136,163,184,0)');
     g.fillStyle = gr; g.fillRect(0, 0, 48, 48); }
   let flakes = [], W = 0, H = 0, raf = 0, last = 0, inView = true, ready = false;
-  const sync = () => btn.setAttribute('aria-pressed', R.dataset.snow === 'on');
+  const sync = () => btns.forEach(b => { const on = R.dataset.snow === 'on'; b.setAttribute('aria-pressed', on); const s = b.querySelector('span'); if (s) s.textContent = on ? 'Выключить снег' : 'Включить снег'; });
   const make = top => { const z = Math.random(); return { x: Math.random() * W, y: top ? -8 : Math.random() * H, r: 1.1 + z * 2.5, v: 16 + z * 38, sw: 6 + Math.random() * 16, ph: Math.random() * 6.28, a: .45 + z * .5 }; };
   function size() {
     const r = cv.getBoundingClientRect(), dpr = Math.min(2, devicePixelRatio || 1);
@@ -791,11 +1064,11 @@ dialog[open]{animation:pop .35s var(--ease)}
     document.addEventListener('visibilitychange', kick);
     cv.classList.add('on'); kick();
   }
-  btn.addEventListener('click', () => {
+  btns.forEach(b => b.addEventListener('click', () => {
     const on = R.dataset.snow !== 'on'; R.dataset.snow = on ? 'on' : 'off';
     try { localStorage.setItem('snow', on ? 'on' : 'off'); } catch (e) {}
     sync(); if (on) { init(); kick(); } else { ctx.clearRect(0, 0, W, H); }
-  });
+  }));
   sync();
   const later = () => (window.requestIdleCallback || (f => setTimeout(f, 300)))(() => { if (R.dataset.snow === 'on') init(); });
   if (document.readyState === 'complete') later(); else addEventListener('load', later);
